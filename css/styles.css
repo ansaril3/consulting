@@ -511,6 +511,36 @@ h2 {
 }
 .step { padding-top: 14px; border-top: 2px solid var(--ink); }
 
+.outcomes { margin-top: 40px; }
+.outcomes-title {
+  margin: 0 0 8px;
+  font-size: clamp(22px, 2.4vw, 28px);
+  letter-spacing: -0.03em;
+}
+.outcome-list {
+  display: grid;
+  gap: 0;
+  margin: 18px 0 0;
+}
+.outcome-list > div {
+  display: grid;
+  grid-template-columns: minmax(10rem, 14rem) 1fr;
+  gap: 18px 28px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  align-items: baseline;
+}
+.outcome-list dt {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.outcome-list dd {
+  margin: 0;
+  color: #2c313b;
+}
+
 .split {
   display: grid;
   grid-template-columns: 1fr 1fr;
