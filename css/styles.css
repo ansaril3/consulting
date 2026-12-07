@@ -11,7 +11,7 @@
   --wrap: 1160px;
   --shadow: 0 20px 50px rgba(18, 20, 26, 0.08);
   --sans: "Manrope", sans-serif;
-  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --display: "IBM Plex Sans", "Manrope", sans-serif;
   color-scheme: light;
 }
 
@@ -199,17 +199,16 @@ body.lock { overflow: hidden; }
 .kicker { color: var(--muted); }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2, h3 {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-weight: 600;
-  font-optical-sizing: auto;
 }
 h1 {
   margin: 0 0 16px;
-  max-width: 16em;
+  max-width: 15em;
   font-size: clamp(34px, 4.3vw, 60px);
-  line-height: 1.05;
-  letter-spacing: -0.03em;
-  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  font-weight: 600;
 }
 .lead {
   max-width: 40rem;
@@ -251,10 +250,10 @@ h1 {
 }
 .stats strong {
   display: block;
-  font-family: var(--serif);
-  font-weight: 600;
+  font-family: var(--display);
+  font-weight: 500;
   font-size: clamp(28px, 3vw, 40px);
-  letter-spacing: -0.03em;
+  letter-spacing: -0.04em;
   line-height: 1;
   margin-bottom: 6px;
 }
@@ -280,9 +279,9 @@ h2 {
   margin: 0 0 28px;
   max-width: 16em;
   font-size: clamp(32px, 4vw, 52px);
-  line-height: 1.08;
-  letter-spacing: -0.025em;
-  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  font-weight: 600;
 }
 
 .about {
@@ -533,7 +532,7 @@ h2 {
   grid-column: 1;
   grid-row: 1 / span 2;
   margin: 0;
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: 32px;
   font-weight: 600;
   letter-spacing: -0.03em;
